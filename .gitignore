@@ -1,0 +1,24 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.iml
+.idea/
+captures/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Логи
+*.log
+
+# Служебное
+.DS_Store
+Thumbs.db
+
+# Локальный помощник для отправки (не для репозитория)
+ЗАЛИТЬ-НА-GITHUB.bat
