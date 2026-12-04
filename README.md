@@ -59,3 +59,8 @@ relay/relay.py                        UDP -> TCP
 tools/test-telemetry.py               проверка без игры
 BeamDash.bat                          запуск одной кнопкой
 ```
+
+## Ссылки
+
+- Telegram: [@dsanetwork](https://t.me/dsanetwork)
+- Лицензия: [MIT](LICENSE) — используй, меняй, распространяй.
